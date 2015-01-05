@@ -18,7 +18,7 @@ We will rely on a few tools for managing the repositories and the build system, 
 
 You will need at least github account and git.
 
-**TODO**: add page with instructions for getting git and setting up ssh keys.
+[Setting up git](Setting up git).
 
 # Creating a new repository
 
