@@ -72,7 +72,7 @@ Clone the repository with the sources:
 
 Now you should have all the documentation in the doc directory.
 
-Clone the respository and switch to the gh-pages branch.
+Clone the respository again on a different location and switch to the gh-pages branch.
 
     mkdir doxygen
     cd doxygen
@@ -95,6 +95,8 @@ Add, commit and push:
 Within some minutes or so you should see the results in:
 
      http://tacman-fp7.github.io/<your-repository>
+
+Notice: the documentation needs to be re-generated and committed for changes to appear on the web.
 
 # Coding guidelines
 
