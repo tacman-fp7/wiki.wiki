@@ -20,7 +20,7 @@ You will need at least github account. Follow this link to set up git](Setting u
 
 You also need to install CMake. CMake is available for many platforms. Get binary installers for Windows from (http://www.cmake.org/) on Linux/Ubuntu you can get it from aptitude:
 
-   sudo apt-get install cmake cmake-gui
+    sudo apt-get install cmake cmake-gui
 
 Finally you need to install YCM (https://github.com/robotology/ycm). YCM provides a set of CMake extensions that facilitates the development of software packages like libraries. Follow instructions here:
 
