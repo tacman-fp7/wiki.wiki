@@ -49,6 +49,8 @@ The repository template-pkg contains example code and Doxygen documentation.
 
 Documentation is written using Doxygen; doxygen tags should be added in the code for documenting functions and classes. Generic documentation can be written in separate files. See for example templage-pkg/doc/main.dox.
 
+In the coding guidelines section we provide some extra tips for Doxygen.
+
 Doxygen produces the documentation by parsing all files within a repository. After you have generated the documentation you need to upload it to the github pages so that it becomes visible. Follow these steps:
 
 ## Enable github pages for your repository
@@ -80,6 +82,7 @@ Clone the respository again on a different location and switch to the gh-pages b
     git checkout gh-pages
     
 Clean repository/branch from all files:
+
     git rm . -rf
 
 Copy documentation files:
