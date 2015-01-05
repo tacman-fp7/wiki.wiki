@@ -70,7 +70,7 @@ Clone the repository with the sources:
     mkdir doc
     cd doc
 
-    ../doxygen/doc/Doxyfile
+    doxygen ../doc/Doxyfile
 
 Now you should have all the documentation in the doc directory.
 
@@ -79,15 +79,15 @@ Clone the respository again on a different location and switch to the gh-pages b
     mkdir doxygen
     cd doxygen
     git clone <your-repository>
-    git checkout gh-pages
+    git checkout --orphan gh-pages
     
 Clean repository/branch from all files:
 
-    git rm . -rf
+    git rm -rf .
 
-Copy documentation files:
+Copy the documentation files we previously generated
 
-    cp ../<your-repository>/doc/* ./ -r
+    cp ../<your-repository>/build/html/* ./ -r
 
 Add, commit and push:
 
