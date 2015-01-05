@@ -47,9 +47,7 @@ fi
 
 ### Git workflow
 
-The owner of each repository is responsible for its maintenance and for setting policies for contributions. He can decided the workflow that better suits his style of development.
-
-Given the average background of the developers in Walkman we should keep things simple and favor contributions from everybody. For these reasons we strongly encourage we limit ourselves to the following workflows:
+The owner of each repository is responsible for its maintenance and for setting policies for contributions. GIT is a powerful tool that can be used in many ways. We encourage we limit ourselves to the following workflows:
 
 ### Centralized Development
 
