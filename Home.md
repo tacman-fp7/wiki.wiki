@@ -89,8 +89,17 @@ Within some minutes or so you should see the results in:
 
      http://tacman-fp7.github.io/<your-repository>
 
+# Coding guidelines
 
+We define minimal set of [Coding Guidelines](coding-guidelines). This page also includes guidelines for documenting your code.
 
+# Template repositories
+
+Checkout the following *template* repositories. They are starting points you can use to build your own library (template-pkg) or simple executable (template-exe).
+
+https://github.com/tacman-fp7/template-pkg
+
+https://github.com/tacman-fp7/template-exe
 
 
 
