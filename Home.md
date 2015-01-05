@@ -22,7 +22,76 @@ You will need at least github account and git.
 
 # Creating a new repository
 
-From the menu in the tacman-fp7 organization, click on the green button "+ New repository", specify the name of the repository and a brief description. Use small caps and separate words with a dash \-.
+From the menu in the tacman-fp7 organization, click on the green button "+ New repository", specify the name of the repository and a brief description. Use small caps and separate words with a dash \-, i.e. templage-pkg.
+
+To clone a repository just type:
+
+    git clone <repository-url>
+
+i.e.
+
+    git clone git@github.com:tacman-fp7/template-pkg.git
+
+We will use github pages to host the repository documentation and Doxygen to write the documentation. Edit the file README.md adding a reference to the documentation, e.g.:
+
+    http://tacman-fp7.github.io/template-pkg
+
+The repository template-pkg contains example code and Doxygen documentation.
+
+# Documentation
+
+Documentation is written using Doxygen; doxygen tags should be added in the code for documenting functions and classes. Generic documentation can be written in separate files. See for example templage-pkg/doc/main.dox.
+
+Doxygen produces the documentation by parsing all files within a repository. After you have generated the documentation you need to upload it to the github pages so that it becomes visible. Follow these steps:
+
+## Enable github pages for your repository
+
+Got to settings, click on *Automatic Page Generation*. 
+
+Now you need to generate the repository and commit it to a special git branch called gh-pages.
+
+## Clone the repository and generate documentation
+
+Clone the repository with the sources: 
+
+    git clone <your-repository>
+
+    cd <your-repository>
+
+    mkdir doc
+    cd doc
+
+    ../doxygen/doc/Doxyfile
+
+Now you should have all the documentation in the doc directory.
+
+Clone the respository and switch to the gh-pages branch.
+
+    mkdir doxygen
+    cd doxygen
+    git clone <your-repository>
+    git checkout gh-pages
+    
+Clean repository/branch from all files:
+    git rm . -rf
+
+Copy documentation files:
+
+    cp ../<your-repository>/doc/* ./ -r
+
+Add, commit and push:
+
+    git add .
+    git commit -m "added documentation"
+    git push origin gh-pages
+
+Within some minutes or so you should see the results in:
+
+     http://tacman-fp7.github.io/<your-repository>
+
+
+
+
 
 
 
