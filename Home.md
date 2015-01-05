@@ -16,7 +16,7 @@ We will rely on a few tools for managing the repositories and the build system, 
 
 # Getting started 
 
-You will need at least github account. Follow this link to [Set up git](Setting up git).
+You will need at least github account. Follow this link to set up git](Setting up git).
 
 # Creating a new repository
 
