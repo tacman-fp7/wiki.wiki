@@ -55,7 +55,7 @@ Doxygen produces the documentation by parsing all files within a repository. Aft
 
 ## Enable github pages for your repository
 
-Got to settings, click on *Automatic Page Generation*. 
+Got to settings, click on *Automatic Page Generation*, then on *Continue to Layouts*.
 
 Now you need to generate the repository and commit it to a special git branch called gh-pages.
 
