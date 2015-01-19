@@ -74,7 +74,7 @@ Clone the repository with the sources:
 
 Now you should have all the documentation in the doc directory.
 
-Clone the respository again on a different location and switch to the gh-pages branch.
+Clone the repository again on a different location and switch to the gh-pages branch.
 
     mkdir doxygen
     cd doxygen
@@ -92,14 +92,28 @@ Copy the documentation files we previously generated
 Add, commit and push:
 
     git add .
-    git commit -m "added documentation"
+    git commit -m "pushed doxygen documentation"
     git push origin gh-pages
 
 Within some minutes or so you should see the results in:
 
-     http://tacman-fp7.github.io/<your-repository>
+    http://tacman-fp7.github.io/<your-repository>
+
 
 Notice: the documentation needs to be re-generated and committed for changes to appear on the web.
+
+Subsequent updated can be done as follows:
+
+    cd <your-repository>
+    doxygen ../doc/Doxyfile
+
+    cd ../../doxygen/<your-repository>
+    cp ../<your-repository>/build/html/* ./ -r
+    git add .
+    git commit --amend
+    git push --force
+
+Since we are not interested in keeping the history of the documentation we recommend using the options --amend and --force to reduce the size of the repository.
 
 # Coding guidelines
 
@@ -112,7 +126,6 @@ Checkout the following *template* repositories. They are starting points you can
 https://github.com/tacman-fp7/template-pkg
 
 https://github.com/tacman-fp7/template-exe
-
 
 
 
