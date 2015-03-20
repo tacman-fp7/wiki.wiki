@@ -121,6 +121,8 @@ You can set up your github repository so that compilation (and runtime) tests ar
 
 In order to do so you have to ask one of the TACMAN administrator to enable tests for your repository. You then have to add a file called .travis.yml which contains the script that is executed by Travis.
 
+A getting started guide is available here:
+
 http://docs.travis-ci.com/user/getting-started/
 
 # Coding guidelines
