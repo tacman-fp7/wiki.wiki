@@ -6,7 +6,7 @@ The software is organized in various components (libraries/executables) hosted i
 
 From an initial investigation we determined that the Consortium uses heterogeneous software frameworks. To facilitate integration activities it is preferable that software is organized in C/C++ libraries that can be easily used in different architectures (of course during development/testing/fast prototyping algorithms can be developed in other languages).
 
-Software written in C/C++ and be compatible with gcc and Visual Studio (**TODO**: we need to specify exact versions/Linux distributions). Dependencies from other libraries/ middleware should be minimized to simplify interoperability. In any case we should keep an updated list of libraries the software depends on.
+Software written in C/C++ and be compatible with gcc and Visual Studio. Dependencies from other libraries/ middleware should be minimized to simplify interoperability. In any case we should keep an updated list of libraries the software depends on.
 
 We will rely on a few tools for managing the repositories and the build system, i.e.:
 
@@ -16,7 +16,7 @@ We will rely on a few tools for managing the repositories and the build system, 
 
 # Getting started 
 
-You will need at least github account. Follow this link to set up git](Setting up git).
+You will need at least github account. [Follow this link to set up git](Setting up git).
 
 You also need to install CMake. CMake is available for many platforms. Get binary installers for Windows from (http://www.cmake.org/) on Linux/Ubuntu you can get it from aptitude:
 
